@@ -64,3 +64,5 @@ Issues and pull requests are welcome — new tools, slab updates when the Financ
 ## License
 
 [MIT](LICENSE) © 2026 Pakistan Buzz / Rafay Waqar. Use it in your own site or app; keep the copyright notice.
+
+The Pakistan Buzz name and logo are not covered by this license and remain the property of Pakistan Buzz. These calculators are for information only and are not tax, legal, or financial advice — always verify figures against the official source (FBR, PTA, NEPRA, PMDC, or your university) before acting on them.
